@@ -601,7 +601,7 @@
     "templates"
   ],
   "announceUpdates": "major",
-  "version": "2.33.3",
+  "version": "2.36.0",
   "globalVariables": {},
   "onePageInputEnabled": true,
   "disableOnlineFeatures": true,
