@@ -87,6 +87,7 @@ class AnalysisBuilder extends HierarchicalContentBuilderBase {
         `Unknown ${this.getCreatorFieldLabel()}`,
       ),
       information_processing: `[[00-${TextFormatter.slugify(contentMainTitle)}-synthesis|${contentMainTitle}]]`,
+      note_header: `${values[this.getUnitFieldId()]}`
     };
   }
 
