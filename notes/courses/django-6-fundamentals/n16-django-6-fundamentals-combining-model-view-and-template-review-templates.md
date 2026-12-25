@@ -9,7 +9,7 @@ categories:
 tags: []
 type: notes
 domain: courses
-instructor: 
+instructor:
   - "[[reindert-jan-ekker|Reindert-Jan Ekker]]"
 course: "Django 6 Fundamentals"
 module: "Combining Model, View, and Template"
